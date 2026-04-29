@@ -1,0 +1,4581 @@
+{
+  "@ethereumjs/util": [
+    {
+      "name": "arrayContainsArray",
+      "module": "@ethereumjs/util",
+      "description": "Returns TRUE if the first specified array contains all elements\nfrom the second one. FALSE otherwise.",
+      "params": [
+        {
+          "name": "superset",
+          "type": "unknown[]",
+          "optional": false
+        },
+        {
+          "name": "subset",
+          "type": "unknown[]",
+          "optional": false
+        },
+        {
+          "name": "some",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "fromAscii",
+      "module": "@ethereumjs/util",
+      "description": "Should be called to get hex representation (prefixed by 0x) of ascii string",
+      "params": [
+        {
+          "name": "stringValue",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "fromUtf8",
+      "module": "@ethereumjs/util",
+      "description": "Should be called to get hex representation (prefixed by 0x) of utf8 string.\nStrips leading and trailing 0's.",
+      "params": [
+        {
+          "name": "stringValue",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "getBinarySize",
+      "module": "@ethereumjs/util",
+      "description": "Get the binary size of a string",
+      "params": [
+        {
+          "name": "str",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "getKeys",
+      "module": "@ethereumjs/util",
+      "description": "Returns the keys from an array of objects.",
+      "params": [
+        {
+          "name": "params",
+          "type": "Record<string, string>[]",
+          "optional": false
+        },
+        {
+          "name": "key",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "allowEmpty",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "string[]"
+    },
+    {
+      "name": "isHexString",
+      "module": "@ethereumjs/util",
+      "description": "Returns a boolean on whether or not the the input starts with '0x' and matches the optional length",
+      "params": [
+        {
+          "name": "value",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "length",
+          "type": "number | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "padToEven",
+      "module": "@ethereumjs/util",
+      "description": "Pads a `String` to have an even length",
+      "params": [
+        {
+          "name": "value",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "stripHexPrefix",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "str",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "toAscii",
+      "module": "@ethereumjs/util",
+      "description": "Should be called to get ascii from its hex representation",
+      "params": [
+        {
+          "name": "hex",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "EthereumJSError",
+      "module": "@ethereumjs/util",
+      "description": "Generic EthereumJS error with attached metadata",
+      "params": [
+        {
+          "name": "type",
+          "type": "T",
+          "optional": false
+        },
+        {
+          "name": "message",
+          "type": "string | undefined",
+          "optional": true
+        },
+        {
+          "name": "stack",
+          "type": "string | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "EthereumJSError"
+    },
+    {
+      "name": "EthereumJSErrorWithoutCode",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "message",
+          "type": "string | undefined",
+          "optional": true
+        },
+        {
+          "name": "stack",
+          "type": "string | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/rlp/dist/esm/errors\").EthereumJSError<{ code: string; }>"
+    },
+    {
+      "name": "formatBigDecimal",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "numerator",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "denominator",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "maxDecimalFactor",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "Units",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [],
+      "returnType": "Units"
+    },
+    {
+      "name": "createAccount",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "accountData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").AccountData",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account"
+    },
+    {
+      "name": "createAccountFromBytesArray",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "values",
+          "type": "Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account"
+    },
+    {
+      "name": "createPartialAccount",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "partialAccountData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").PartialAccountData",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account"
+    },
+    {
+      "name": "createAccountFromRLP",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account"
+    },
+    {
+      "name": "createPartialAccountFromRLP",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account"
+    },
+    {
+      "name": "accountBodyFromSlim",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "body",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").AccountBodyBytes",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>[]"
+    },
+    {
+      "name": "accountBodyToSlim",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "body",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").AccountBodyBytes",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>[]"
+    },
+    {
+      "name": "accountBodyToRLP",
+      "module": "@ethereumjs/util",
+      "description": "Converts a slim account (per snap protocol spec) to the RLP encoded version of the account",
+      "params": [
+        {
+          "name": "body",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").AccountBodyBytes",
+          "optional": false
+        },
+        {
+          "name": "couldBeSlim",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "Account",
+      "module": "@ethereumjs/util",
+      "description": "Account class to load and maintain the  basic account objects.\nSupports partial loading and access required for stateless with null\nas the placeholder.\n\nNote: passing undefined in constructor is different from null\nWhile undefined leads to default assignment, null is retained\nto track the information not available/loaded because of partial\nwitness access",
+      "params": [
+        {
+          "name": "nonce",
+          "type": "bigint | null | undefined",
+          "optional": true
+        },
+        {
+          "name": "balance",
+          "type": "bigint | null | undefined",
+          "optional": true
+        },
+        {
+          "name": "storageRoot",
+          "type": "Uint8Array<ArrayBufferLike> | null | undefined",
+          "optional": true
+        },
+        {
+          "name": "codeHash",
+          "type": "Uint8Array<ArrayBufferLike> | null | undefined",
+          "optional": true
+        },
+        {
+          "name": "codeSize",
+          "type": "number | null | undefined",
+          "optional": true
+        },
+        {
+          "name": "version",
+          "type": "number | null | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Account"
+    },
+    {
+      "name": "isValidAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hexAddress",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "toChecksumAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hexAddress",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "eip1191ChainId",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").BigIntLike | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "isValidChecksumAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hexAddress",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "eip1191ChainId",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").BigIntLike | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "generateAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "from",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "nonce",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "generateAddress2",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "from",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "salt",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "initCode",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "isValidPrivate",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "privateKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isValidPublic",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "publicKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "sanitize",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "pubToAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "pubKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "sanitize",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "publicToAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "pubKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "sanitize",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "privateToPublic",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "privateKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "privateToAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "privateKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "importPublic",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "publicKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "zeroAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "isZeroAddress",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hexAddress",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "createZeroAddress",
+      "module": "@ethereumjs/util",
+      "description": "Returns the zero address.",
+      "params": [],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createAddressFromBigInt",
+      "module": "@ethereumjs/util",
+      "description": "Returns an Address object from a bigint address (they are stored as bigints on the stack)",
+      "params": [
+        {
+          "name": "value",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createAddressFromString",
+      "module": "@ethereumjs/util",
+      "description": "Returns an Address object from a hex-encoded string.",
+      "params": [
+        {
+          "name": "str",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createAddressFromPublicKey",
+      "module": "@ethereumjs/util",
+      "description": "Returns an address for a given public key.",
+      "params": [
+        {
+          "name": "pubKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createAddressFromPrivateKey",
+      "module": "@ethereumjs/util",
+      "description": "Returns an address for a given private key.",
+      "params": [
+        {
+          "name": "privateKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createContractAddress",
+      "module": "@ethereumjs/util",
+      "description": "Generates an address for a newly created contract.",
+      "params": [
+        {
+          "name": "from",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "nonce",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "createContractAddress2",
+      "module": "@ethereumjs/util",
+      "description": "Generates an address for a contract created using CREATE2.",
+      "params": [
+        {
+          "name": "from",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "salt",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "initCode",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "Address",
+      "module": "@ethereumjs/util",
+      "description": "Handling and generating Ethereum addresses",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Address"
+    },
+    {
+      "name": "withdrawalToBytesArray",
+      "module": "@ethereumjs/util",
+      "description": "Convert a withdrawal to a byte array",
+      "params": [
+        {
+          "name": "withdrawal",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").Withdrawal | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").WithdrawalData",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").WithdrawalBytes"
+    },
+    {
+      "name": "createWithdrawal",
+      "module": "@ethereumjs/util",
+      "description": "Creates a validator withdrawal request to be submitted to the consensus layer",
+      "params": [
+        {
+          "name": "withdrawalData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").WithdrawalData",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").Withdrawal"
+    },
+    {
+      "name": "createWithdrawalFromBytesArray",
+      "module": "@ethereumjs/util",
+      "description": "Creates a validator withdrawal request to be submitted to the consensus layer from\nan RLP list",
+      "params": [
+        {
+          "name": "withdrawalArray",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").WithdrawalBytes",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").Withdrawal"
+    },
+    {
+      "name": "Withdrawal",
+      "module": "@ethereumjs/util",
+      "description": "Representation of EIP-4895 withdrawal data",
+      "params": [
+        {
+          "name": "index",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "validatorIndex",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "address",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "amount",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "Withdrawal"
+    },
+    {
+      "name": "calculateSigRecovery",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "v",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "chainId",
+          "type": "bigint | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "ecrecover",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "msgHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "v",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "r",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "s",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "chainId",
+          "type": "bigint | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "toRPCSig",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "v",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "r",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "s",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "chainId",
+          "type": "bigint | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "toCompactSig",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "v",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "r",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "s",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "chainId",
+          "type": "bigint | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "fromRPCSig",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "sig",
+          "type": "`0x${string}`",
+          "optional": false
+        }
+      ],
+      "returnType": "{ v: bigint; r: Uint8Array<ArrayBufferLike>; s: Uint8Array<ArrayBufferLike>; }"
+    },
+    {
+      "name": "isValidSignature",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "v",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "r",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "s",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "homesteadOrLater",
+          "type": "boolean | undefined",
+          "optional": false
+        },
+        {
+          "name": "chainId",
+          "type": "bigint | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "hashPersonalMessage",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "message",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bytesToInt32",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "bytesToBigInt64",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "int32ToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "number",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bigInt64ToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bytesToUtf8",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "equalsBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "a",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "b",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "hexToBigInt",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "input",
+          "type": "`0x${string}`",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "bytesToBits",
+      "module": "@ethereumjs/util",
+      "description": "Converts a Uint8Array of bytes into an array of bits.",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "bitLength",
+          "type": "number | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "number[]"
+    },
+    {
+      "name": "bitsToBytes",
+      "module": "@ethereumjs/util",
+      "description": "Converts an array of bits into a Uint8Array.\nThe input bits are grouped into sets of 8, with the first bit in each group being the most significant.",
+      "params": [
+        {
+          "name": "bits",
+          "type": "number[]",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "matchingBytesLength",
+      "module": "@ethereumjs/util",
+      "description": "Compares two byte arrays and returns the count of consecutively matching items from the start.",
+      "params": [
+        {
+          "name": "bytes1",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "bytes2",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "matchingBitsLength",
+      "module": "@ethereumjs/util",
+      "description": "Compares two arrays of bits (0 or 1) and returns the count of consecutively matching bits from the start.",
+      "params": [
+        {
+          "name": "bits1",
+          "type": "number[]",
+          "optional": false
+        },
+        {
+          "name": "bits2",
+          "type": "number[]",
+          "optional": false
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "equalsBits",
+      "module": "@ethereumjs/util",
+      "description": "Checks whether two arrays of bits are equal.\n\nTwo arrays are considered equal if they have the same length and each corresponding element is identical.",
+      "params": [
+        {
+          "name": "bits1",
+          "type": "number[]",
+          "optional": false
+        },
+        {
+          "name": "bits2",
+          "type": "number[]",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "bytesToUnprefixedHex",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@noble/hashes/utils\").TArg<Uint8Array<ArrayBufferLike>>",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "hexToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hex",
+          "type": "`0x${string}`",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "unprefixedHexToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hex",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bytesToHex",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "bytesToBigInt",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "bytesToInt",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "intToHex",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "i",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "intToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "i",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bigIntToBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "num",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "littleEndian",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "setLengthLeft",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "msg",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "length",
+          "type": "number",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/bytes\").SetLengthOpts | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "setLengthRight",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "msg",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "length",
+          "type": "number",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/bytes\").SetLengthOpts | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "unpadBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "a",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "unpadArray",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "a",
+          "type": "number[]",
+          "optional": false
+        }
+      ],
+      "returnType": "number[]"
+    },
+    {
+      "name": "unpadHex",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "a",
+          "type": "`0x${string}`",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "toBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "v",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/bytes\").ToBytesInputTypes",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "fromSigned",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "num",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "toUnsigned",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "num",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "addHexPrefix",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "str",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "short",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "string | Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "maxLength",
+          "type": "number | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "validateNoLeadingZeroes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "values",
+          "type": "{ [key: string]: Uint8Array<ArrayBufferLike> | undefined; }",
+          "optional": false
+        }
+      ],
+      "returnType": "void"
+    },
+    {
+      "name": "bigIntToHex",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "num",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "bigIntMax",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "args",
+          "type": "bigint[]",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "bigIntMin",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "args",
+          "type": "bigint[]",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "bigIntToUnpaddedBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "bigIntToAddressBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "strict",
+          "type": "boolean | undefined",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "intToUnpaddedBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "compareBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value1",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "value2",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "number"
+    },
+    {
+      "name": "randomBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "length",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "concatBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "arrays",
+          "type": "Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "utf8ToBytes",
+      "module": "@ethereumjs/util",
+      "description": "Converts string to bytes using UTF8 encoding.\nBuilt-in doesn't validate input to be string: we do the check.\nNon-ASCII details are delegated to the platform `TextEncoder`.",
+      "params": [
+        {
+          "name": "str",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike> & Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "isNestedUint8Array",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "value",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "toType",
+      "module": "@ethereumjs/util",
+      "description": "Convert an input to a specified type.\nInput of null/undefined returns null/undefined regardless of the output type.",
+      "params": [
+        {
+          "name": "input",
+          "type": "null",
+          "optional": false
+        },
+        {
+          "name": "outputType",
+          "type": "T",
+          "optional": false
+        }
+      ],
+      "returnType": "null"
+    },
+    {
+      "name": "isEOACode7702AuthorizationListBytes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytes | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationList",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isEOACode7702AuthorizationList",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytes | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationList",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "eoaCode7702AuthorizationListBytesItemToJSON",
+      "module": "@ethereumjs/util",
+      "description": "Converts an authorization list to a JSON format",
+      "params": [
+        {
+          "name": "authorizationList",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItem",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItem"
+    },
+    {
+      "name": "eoaCode7702AuthorizationListJSONItemToBytes",
+      "module": "@ethereumjs/util",
+      "description": "Converts an authority list in JSON to a bytes format",
+      "params": [
+        {
+          "name": "authorizationList",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItem",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItem"
+    },
+    {
+      "name": "eoaCode7702AuthorizationMessageToSign",
+      "module": "@ethereumjs/util",
+      "description": "Returns the bytes (RLP-encoded) to sign",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItemUnsigned | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItemUnsigned",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "eoaCode7702AuthorizationHashedMessageToSign",
+      "module": "@ethereumjs/util",
+      "description": "Hashes the RLP-encoded message to sign",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItemUnsigned | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItemUnsigned",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "eoaCode7702SignAuthorization",
+      "module": "@ethereumjs/util",
+      "description": "Signs an authorization list item and returns it in `bytes` format.\nTo get the JSON format, use `authorizationListBytesToJSON([signed])[0] to convert it`",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItemUnsigned | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItemUnsigned",
+          "optional": false
+        },
+        {
+          "name": "privateKey",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "ecSign",
+          "type": "((msg: Uint8Array<ArrayBufferLike>, pk: Uint8Array<ArrayBufferLike>, ecSignOpts?: { extraEntropy?: boolean | Uint8Array<ArrayBufferLike> | undefined; } | undefined) => Pick<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@noble/curves/abstract/weierstrass\").ECDSASignature, \"recovery\" | \"r\" | \"s\">) | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItem"
+    },
+    {
+      "name": "eoaCode7702RecoverAuthority",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListBytesItem | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").EOACode7702AuthorizationListItem",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "getBinaryTreeStem",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "hashFunction",
+          "type": "(value: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "address",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "treeIndex",
+          "type": "number | bigint | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "getBinaryTreeIndicesForStorageSlot",
+      "module": "@ethereumjs/util",
+      "description": "Calculates the position of the storage key in the BinaryTree tree, determining\nboth the tree index (the node in the tree) and the subindex (the position within the node).",
+      "params": [
+        {
+          "name": "storageKey",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "{ treeIndex: bigint; subIndex: number; }"
+    },
+    {
+      "name": "getBinaryTreeIndicesForCodeChunk",
+      "module": "@ethereumjs/util",
+      "description": "Calculates the position of the code chunks in the BinaryTree tree, determining\nboth the tree index (the node in the tree) and the subindex (the position within the node).",
+      "params": [
+        {
+          "name": "chunkId",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "{ treeIndex: number; subIndex: number; }"
+    },
+    {
+      "name": "decodeBinaryTreeLeafBasicData",
+      "module": "@ethereumjs/util",
+      "description": "This function extracts and decodes account header elements (version, nonce, code size, and balance)\nfrom an encoded `Uint8Array` representation of raw BinaryTree leaf-node basic data. Each component is sliced\nfrom the `encodedBasicData` array based on predefined offsets and lengths, and then converted\nto its appropriate type (integer or BigInt).",
+      "params": [
+        {
+          "name": "encodedBasicData",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/binaryTree\").BinaryTreeLeafBasicData"
+    },
+    {
+      "name": "encodeBinaryTreeLeafBasicData",
+      "module": "@ethereumjs/util",
+      "description": "This function takes a `BinaryTreeLeafBasicData` object and encodes its properties\n(version, nonce, code size, and balance) into a compact `Uint8Array` format. Each\nproperty is serialized and padded to match the required byte lengths defined by\nEIP-7864. Additionally, 4 bytes are reserved for future use as specified\nin EIP-7864.",
+      "params": [
+        {
+          "name": "account",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/account\").Account",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "generateBinaryTreeCodeStems",
+      "module": "@ethereumjs/util",
+      "description": "Helper method for generating the code stems necessary for putting code",
+      "params": [
+        {
+          "name": "numChunks",
+          "type": "number",
+          "optional": false
+        },
+        {
+          "name": "address",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "hashFunction",
+          "type": "(input: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>[]"
+    },
+    {
+      "name": "getBinaryTreeKey",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "stem",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "leaf",
+          "type": "Uint8Array<ArrayBufferLike> | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/binaryTree\").BinaryTreeLeafType",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "getBinaryTreeKeyForCodeChunk",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "address",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "chunkId",
+          "type": "number",
+          "optional": false
+        },
+        {
+          "name": "hashFunction",
+          "type": "(input: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "chunkifyBinaryTreeCode",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "code",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>[]"
+    },
+    {
+      "name": "getBinaryTreeKeyForStorageSlot",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "address",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address",
+          "optional": false
+        },
+        {
+          "name": "storageKey",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "hashFunction",
+          "type": "(input: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "generateBinaryTreeChunkSuffixes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "numChunks",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "number[]"
+    },
+    {
+      "name": "getBlob",
+      "module": "@ethereumjs/util",
+      "description": "Converts arbitrary byte data into EIP-4844 blob format.\nSplits data into 4096 field elements of 32 bytes each, with proper alignment.",
+      "params": [
+        {
+          "name": "data",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "getBlobs",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "input",
+          "type": "string | string[]",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`[]"
+    },
+    {
+      "name": "blobsToCommitments",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "kzg",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/kzg\").KZG",
+          "optional": false
+        },
+        {
+          "name": "blobs",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`[]"
+    },
+    {
+      "name": "blobsToProofs",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "kzg",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/kzg\").KZG",
+          "optional": false
+        },
+        {
+          "name": "blobs",
+          "type": "`0x${string}`[]",
+          "optional": false
+        },
+        {
+          "name": "commitments",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`[]"
+    },
+    {
+      "name": "computeVersionedHash",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "commitment",
+          "type": "`0x${string}`",
+          "optional": false
+        },
+        {
+          "name": "blobCommitmentVersion",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`"
+    },
+    {
+      "name": "commitmentsToVersionedHashes",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "commitments",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`[]"
+    },
+    {
+      "name": "blobsToCells",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "kzg",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/kzg\").KZG",
+          "optional": false
+        },
+        {
+          "name": "blobs",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "[`0x${string}`[], number[]]"
+    },
+    {
+      "name": "blobsToCellsAndProofs",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "kzg",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/kzg\").KZG",
+          "optional": false
+        },
+        {
+          "name": "blobs",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "[`0x${string}`[], `0x${string}`[], number[]]"
+    },
+    {
+      "name": "blobsToCellProofs",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "kzg",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/kzg\").KZG",
+          "optional": false
+        },
+        {
+          "name": "blobs",
+          "type": "`0x${string}`[]",
+          "optional": false
+        }
+      ],
+      "returnType": "`0x${string}`[]"
+    },
+    {
+      "name": "Lock",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [],
+      "returnType": "Lock"
+    },
+    {
+      "name": "MapDB",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "database",
+          "type": "Map<TKey, TValue> | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "MapDB"
+    },
+    {
+      "name": "fetchFromProvider",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "params",
+          "type": "rpcParams",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<any>"
+    },
+    {
+      "name": "getProvider",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "provider",
+          "type": "string | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/provider\").EthersProvider",
+          "optional": false
+        }
+      ],
+      "returnType": "string"
+    },
+    {
+      "name": "createCLRequest",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "bytes",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/request\").CLRequest<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/request\").CLRequestType>"
+    },
+    {
+      "name": "CLRequest",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "requestType",
+          "type": "T",
+          "optional": false
+        },
+        {
+          "name": "requestData",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "CLRequest"
+    },
+    {
+      "name": "PrioritizedTaskExecutor",
+      "module": "@ethereumjs/util",
+      "description": "",
+      "params": [
+        {
+          "name": "maxPoolSize",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "PrioritizedTaskExecutor"
+    }
+  ],
+  "@ethereumjs/rlp": [
+    {
+      "name": "hexToBytes",
+      "module": "@ethereumjs/rlp",
+      "description": "",
+      "params": [
+        {
+          "name": "hex",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "encode",
+      "module": "@ethereumjs/rlp",
+      "description": "RLP Encoding based on https://ethereum.org/en/developers/docs/data-structures-and-encoding/rlp/\nThis function takes in data, converts it to Uint8Array if not,\nand adds a length for recursion.",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/rlp/dist/esm/index\").Input",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "decode",
+      "module": "@ethereumjs/rlp",
+      "description": "RLP Decoding based on https://ethereum.org/en/developers/docs/data-structures-and-encoding/rlp/",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/rlp/dist/esm/index\").Input",
+          "optional": false
+        },
+        {
+          "name": "stream",
+          "type": "false | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike> | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/rlp/dist/esm/index\").NestedUint8Array"
+    },
+    {
+      "name": "EthereumJSErrorWithoutCode",
+      "module": "@ethereumjs/rlp",
+      "description": "",
+      "params": [
+        {
+          "name": "message",
+          "type": "string | undefined",
+          "optional": true
+        },
+        {
+          "name": "stack",
+          "type": "string | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/rlp/dist/esm/errors\").EthereumJSError<{ code: string; }>"
+    },
+    {
+      "name": "EthereumJSError",
+      "module": "@ethereumjs/rlp",
+      "description": "Generic EthereumJS error with attached metadata",
+      "params": [
+        {
+          "name": "type",
+          "type": "T",
+          "optional": false
+        },
+        {
+          "name": "message",
+          "type": "string | undefined",
+          "optional": true
+        },
+        {
+          "name": "stack",
+          "type": "string | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "EthereumJSError"
+    }
+  ],
+  "@ethereumjs/common": [
+    {
+      "name": "Common",
+      "module": "@ethereumjs/common",
+      "description": "Common class to access chain and hardfork parameters and to provide\na unified and shared view on the network and hardfork state.\n\nUse the {@link createCustomCommon} constructor for creating simple\ncustom chain {@link Common} objects (more complete custom chain setups\ncan be created via the main constructor).\n\nUse the {@link createCommonFromGethGenesis} constructor for creating\na Common object from a Geth genesis file.",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").CommonOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "Common"
+    },
+    {
+      "name": "createCustomCommon",
+      "module": "@ethereumjs/common",
+      "description": "Creates a {@link Common} object for a custom chain, based on a standard one.\n\nIt uses all the {@link Chain} parameters from the {@link baseChain} option except the ones overridden\nin a provided {@link chainParamsOrName} dictionary. Some usage example:\n\n```javascript\nimport { createCustomCommon, Mainnet } from '@ethereumjs/common'\n\ncreateCustomCommon({chainId: 123}, Mainnet)\n```",
+      "params": [
+        {
+          "name": "partialConfig",
+          "type": "Partial<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").ChainConfig>",
+          "optional": false
+        },
+        {
+          "name": "baseChain",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").ChainConfig",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").BaseOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common"
+    },
+    {
+      "name": "createCommonFromGethGenesis",
+      "module": "@ethereumjs/common",
+      "description": "Static method to load and set common from a geth genesis object",
+      "params": [
+        {
+          "name": "genesisJSON",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GethGenesis",
+          "optional": false
+        },
+        {
+          "name": "{ chain, eips, genesisHash, hardfork, params, customCrypto }",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").GethConfigOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common"
+    },
+    {
+      "name": "parseGethGenesisState",
+      "module": "@ethereumjs/common",
+      "description": "Parses the geth genesis state into Blockchain {@link GenesisState}",
+      "params": [
+        {
+          "name": "gethGenesis",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GethGenesis",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GenesisState"
+    },
+    {
+      "name": "parseGethGenesis",
+      "module": "@ethereumjs/common",
+      "description": "Parses a genesis object exported from Geth into parameters for Common instance",
+      "params": [
+        {
+          "name": "gethGenesis",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GethGenesis",
+          "optional": false
+        },
+        {
+          "name": "name",
+          "type": "string | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "{ name: string | undefined; chainId: number; depositContractAddress: string | undefined; genesis: { timestamp: `0x${string}`; gasLimit: `0x${string}`; difficulty: `0x${string}` | undefined; nonce: `0x${string}`; extraData: `0x${string}`; mixHash: `0x${string}` | undefined; coinbase: `0x${string}` | undefined; baseFeePerGas: number | `0x${string}` | null | undefined; excessBlobGas: string | undefined; requestsHash: string | undefined; }; hardfork: string | undefined; hardforks: ConfigHardfork[]; customHardforks: import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").HardforksDict | undefined; bootstrapNodes: never[]; consensus: { type: string; algorithm: string; clique: { period: number | undefined; epoch: number | undefined; }; ethash?: undefined; } | { type: string; algorithm: string; ethash: {}; clique?: undefined; }; }"
+    },
+    {
+      "name": "getPresetChainConfig",
+      "module": "@ethereumjs/common",
+      "description": "",
+      "params": [
+        {
+          "name": "chain",
+          "type": "string | number",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/types\").ChainConfig"
+    }
+  ],
+  "@ethereumjs/tx": [
+    {
+      "name": "createTx",
+      "module": "@ethereumjs/tx",
+      "description": "Create a transaction from a `txData` object",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        },
+        {
+          "name": "txOptions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").Transaction[T]"
+    },
+    {
+      "name": "createTxFromBlockBodyData",
+      "module": "@ethereumjs/tx",
+      "description": "When decoding a BlockBody, in the transactions field, a field is either:\nA Uint8Array (a TypedTransaction - encoded as TransactionType || rlp(TransactionPayload))\nA Uint8Array[] (Legacy Transaction)\nThis method returns the right transaction.",
+      "params": [
+        {
+          "name": "data",
+          "type": "Uint8Array<ArrayBufferLike> | Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        },
+        {
+          "name": "txOptions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/legacy/tx\").LegacyTx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/2930/tx\").AccessList2930Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/1559/tx\").FeeMarket1559Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/7702/tx\").EOACode7702Tx"
+    },
+    {
+      "name": "createTxFromJSONRPCProvider",
+      "module": "@ethereumjs/tx",
+      "description": "Method to retrieve a transaction from the provider",
+      "params": [
+        {
+          "name": "provider",
+          "type": "string | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/provider\").EthersProvider",
+          "optional": false
+        },
+        {
+          "name": "txHash",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "txOptions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/legacy/tx\").LegacyTx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/2930/tx\").AccessList2930Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/1559/tx\").FeeMarket1559Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/7702/tx\").EOACode7702Tx>"
+    },
+    {
+      "name": "createTxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "This method tries to decode serialized data.",
+      "params": [
+        {
+          "name": "data",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "txOptions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").Transaction[T]"
+    },
+    {
+      "name": "createTxFromRPC",
+      "module": "@ethereumjs/tx",
+      "description": "Method to decode data retrieved from RPC, such as `eth_getTransactionByHash`\nNote that this normalizes some of the parameters",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxData[T]",
+          "optional": false
+        },
+        {
+          "name": "txOptions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").Transaction[T]>"
+    },
+    {
+      "name": "FeeMarket1559Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Typed transaction with a new gas fee market mechanism\n\n- TransactionType: 2\n- EIP: [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").FeeMarketEIP1559TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "FeeMarket1559Tx"
+    },
+    {
+      "name": "createFeeMarket1559Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a data dictionary.\n\nFormat: { chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, v, r, s }\n\nNotes:\n- `chainId` will be set automatically if not provided\n- All parameters are optional and have some basic default values",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").FeeMarketEIP1559TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/1559/tx\").FeeMarket1559Tx"
+    },
+    {
+      "name": "create1559FeeMarketTxFromBytesArray",
+      "module": "@ethereumjs/tx",
+      "description": "Create a transaction from an array of byte encoded values ordered according to the devp2p network encoding - format noted below.\n\nFormat: `[chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, signatureYParity, signatureR, signatureS]`",
+      "params": [
+        {
+          "name": "values",
+          "type": "FeeMarketEIP1559TxValuesArray",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/1559/tx\").FeeMarket1559Tx"
+    },
+    {
+      "name": "createFeeMarket1559TxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from an RLP serialized tx.\n\nFormat: `0x02 || rlp([chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, signatureYParity, signatureR, signatureS])`",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/1559/tx\").FeeMarket1559Tx"
+    },
+    {
+      "name": "AccessList2930Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Typed transaction with optional access lists\n\n- TransactionType: 1\n- EIP: [EIP-2930](https://eips.ethereum.org/EIPS/eip-2930)",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList2930TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "AccessList2930Tx"
+    },
+    {
+      "name": "createAccessList2930Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a data dictionary.\n\nFormat: { chainId, nonce, gasPrice, gasLimit, to, value, data, accessList,\nv, r, s }\n\nNotes:\n- `chainId` will be set automatically if not provided\n- All parameters are optional and have some basic default values",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList2930TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/2930/tx\").AccessList2930Tx"
+    },
+    {
+      "name": "createAccessList2930TxFromBytesArray",
+      "module": "@ethereumjs/tx",
+      "description": "Create a transaction from an array of byte encoded values ordered according to the devp2p network encoding - format noted below.\n\nFormat: `[chainId, nonce, gasPrice, gasLimit, to, value, data, accessList,\nsignatureYParity (v), signatureR (r), signatureS (s)]`",
+      "params": [
+        {
+          "name": "values",
+          "type": "AccessList2930TxValuesArray",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/2930/tx\").AccessList2930Tx"
+    },
+    {
+      "name": "createAccessList2930TxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a RLP serialized tx.\n\nFormat: `0x01 || rlp([chainId, nonce, gasPrice, gasLimit, to, value, data, accessList,\nsignatureYParity (v), signatureR (r), signatureS (s)])`",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/2930/tx\").AccessList2930Tx"
+    },
+    {
+      "name": "Blob4844Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Typed transaction with a new gas fee market mechanism for transactions that include \"blobs\" of data\n\n- TransactionType: 3\n- EIP: [EIP-4844](https://eips.ethereum.org/EIPS/eip-4844)\n\nThis tx type has two \"modes\": the plain canonical format only contains `blobVersionedHashes`.\nIf blobs are passed in the tx automatically switches to \"Network Wrapper\" format and the\n`networkWrapperVersion` will be set or validated.",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").BlobEIP4844TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Blob4844Tx"
+    },
+    {
+      "name": "createBlob4844Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a Blob4844Tx transaction from a data dictionary.\n\nIf blobs are provided the tx will be instantiated in the \"Network Wrapper\" format,\notherwise in the canonical form represented on-chain.",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").BlobEIP4844TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx"
+    },
+    {
+      "name": "createBlob4844TxFromBytesArray",
+      "module": "@ethereumjs/tx",
+      "description": "Create a Blob4844Tx transaction from an array of byte encoded values ordered according to the devp2p network encoding.\nOnly canonical format supported, otherwise use `createBlob4844TxFromSerializedNetworkWrapper()`.",
+      "params": [
+        {
+          "name": "values",
+          "type": "BlobEIP4844TxValuesArray",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx"
+    },
+    {
+      "name": "createBlob4844TxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a Blob4844Tx transaction from an RLP serialized transaction.\nOnly canonical format supported, otherwise use `createBlob4844TxFromSerializedNetworkWrapper()`.",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx"
+    },
+    {
+      "name": "createBlob4844TxFromSerializedNetworkWrapper",
+      "module": "@ethereumjs/tx",
+      "description": "Creates a Blob4844Tx transaction from the network encoding of a blob transaction wrapper.\nThis function handles the \"Network Wrapper\" format that includes blobs, commitments, and proofs.",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx"
+    },
+    {
+      "name": "createMinimal4844TxFromNetworkWrapper",
+      "module": "@ethereumjs/tx",
+      "description": "Creates the minimal representation of a blob transaction from the network wrapper version.\nThe minimal representation is used when adding transactions to an execution payload/block",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/4844/tx\").Blob4844Tx"
+    },
+    {
+      "name": "blobTxNetworkWrapperToJSON",
+      "module": "@ethereumjs/tx",
+      "description": "Returns the EIP 4844 transaction network wrapper in JSON format similar to toJSON, including\nblobs, commitments, and proofs fields",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").JSONBlobTxNetworkWrapper"
+    },
+    {
+      "name": "EOACode7702Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Typed transaction with the ability to set codes on EOA accounts\n\n- TransactionType: 4\n- EIP: [EIP-7702](https://github.com/ethereum/EIPs/blob/62419ca3f45375db00b04a368ea37c0bfb05386a/EIPS/eip-7702.md)",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").EOACode7702TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "EOACode7702Tx"
+    },
+    {
+      "name": "createEOACode7702Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a data dictionary.\n\nFormat: { chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, v, r, s }\n\nNotes:\n- `chainId` will be set automatically if not provided\n- All parameters are optional and have some basic default values",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").EOACode7702TxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/7702/tx\").EOACode7702Tx"
+    },
+    {
+      "name": "createEOACode7702TxFromBytesArray",
+      "module": "@ethereumjs/tx",
+      "description": "Create a transaction from an array of byte encoded values ordered according to the devp2p network encoding - format noted below.\n\nFormat: `[chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, authorityList, signatureYParity, signatureR, signatureS]`",
+      "params": [
+        {
+          "name": "values",
+          "type": "EOACode7702TxValuesArray",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/7702/tx\").EOACode7702Tx"
+    },
+    {
+      "name": "createEOACode7702TxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a RLP serialized tx.\n\nFormat: `0x04 || rlp([chainId, nonce, maxPriorityFeePerGas, maxFeePerGas, gasLimit, to, value, data,\naccessList, signatureYParity, signatureR, signatureS])`",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/7702/tx\").EOACode7702Tx"
+    },
+    {
+      "name": "LegacyTx",
+      "module": "@ethereumjs/tx",
+      "description": "An Ethereum non-typed (legacy) transaction",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").LegacyTxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "LegacyTx"
+    },
+    {
+      "name": "createLegacyTx",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a data dictionary.\n\nFormat: { nonce, gasPrice, gasLimit, to, value, data, v, r, s }\n\nNotes:\n- All parameters are optional and have some basic default values",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").LegacyTxData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/legacy/tx\").LegacyTx"
+    },
+    {
+      "name": "createLegacyTxFromBytesArray",
+      "module": "@ethereumjs/tx",
+      "description": "Create a transaction from an array of byte encoded values ordered according to the devp2p network encoding - format noted below.\n\nFormat: `[nonce, gasPrice, gasLimit, to, value, data, v, r, s]`",
+      "params": [
+        {
+          "name": "values",
+          "type": "LegacyTxValuesArray",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/legacy/tx\").LegacyTx"
+    },
+    {
+      "name": "createLegacyTxFromRLP",
+      "module": "@ethereumjs/tx",
+      "description": "Instantiate a transaction from a RLP serialized tx.\n\nFormat: `rlp([nonce, gasPrice, gasLimit, to, value, data,\nsignatureV, signatureR, signatureS])`",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TxOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/legacy/tx\").LegacyTx"
+    },
+    {
+      "name": "isAccessListBytes",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if input is AccessListBytes format",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessListBytes | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isAccessList",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if input is AccessList format",
+      "params": [
+        {
+          "name": "input",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessListBytes | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isLegacyTx",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction is a Legacy transaction",
+      "params": [
+        {
+          "name": "tx",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isAccessList2930Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction is an AccessList EIP-2930 transaction",
+      "params": [
+        {
+          "name": "tx",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isFeeMarket1559Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction is a Fee Market EIP-1559 transaction",
+      "params": [
+        {
+          "name": "tx",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isBlob4844Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction is a Blob EIP-4844 transaction",
+      "params": [
+        {
+          "name": "tx",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isEOACode7702Tx",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction is an EOA Code EIP-7702 transaction",
+      "params": [
+        {
+          "name": "tx",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isLegacyTxData",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction data is Legacy transaction data",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isAccessList2930TxData",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction data is AccessList EIP-2930 transaction data",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isFeeMarket1559TxData",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction data is Fee Market EIP-1559 transaction data",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isBlob4844TxData",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction data is Blob EIP-4844 transaction data",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "isEOACode7702TxData",
+      "module": "@ethereumjs/tx",
+      "description": "Type guard to check if transaction data is EOA Code EIP-7702 transaction data",
+      "params": [
+        {
+          "name": "txData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "normalizeTxParams",
+      "module": "@ethereumjs/tx",
+      "description": "",
+      "params": [
+        {
+          "name": "txParamsFromRPC",
+          "type": "any",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTxData"
+    },
+    {
+      "name": "accessListBytesToJSON",
+      "module": "@ethereumjs/tx",
+      "description": "Converts an access list in bytes to a JSON format",
+      "params": [
+        {
+          "name": "accessList",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessListBytes",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList"
+    },
+    {
+      "name": "accessListJSONToBytes",
+      "module": "@ethereumjs/tx",
+      "description": "Converts an access list in JSON to a bytes format",
+      "params": [
+        {
+          "name": "accessList",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessList",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").AccessListBytes"
+    }
+  ],
+  "@ethereumjs/block": [
+    {
+      "name": "executionPayloadFromBeaconPayload",
+      "module": "@ethereumjs/block",
+      "description": "Converts a beacon block execution payload JSON object {@link BeaconPayloadJSON} to the {@link ExecutionPayload} data needed to construct a {@link Block}.\nThe JSON data can be retrieved from a consensus layer (CL) client on this Beacon API `/eth/v2/beacon/blocks/[block number]`",
+      "params": [
+        {
+          "name": "payload",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/from-beacon-payload\").BeaconPayloadJSON",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").ExecutionPayload"
+    },
+    {
+      "name": "genRequestsRoot",
+      "module": "@ethereumjs/block",
+      "description": "Returns the requests trie root for an array of CLRequests",
+      "params": [
+        {
+          "name": "requests",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/request\").CLRequest<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/request\").CLRequestType>[]",
+          "optional": false
+        },
+        {
+          "name": "sha256Function",
+          "type": "(msg: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "genTransactionsTrieRoot",
+      "module": "@ethereumjs/block",
+      "description": "Returns the txs trie root for array of TypedTransaction",
+      "params": [
+        {
+          "name": "txs",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction[]",
+          "optional": false
+        },
+        {
+          "name": "emptyTrie",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike>>"
+    },
+    {
+      "name": "genWithdrawalsTrieRoot",
+      "module": "@ethereumjs/block",
+      "description": "Returns the withdrawals trie root for array of Withdrawal.",
+      "params": [
+        {
+          "name": "wts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").Withdrawal[]",
+          "optional": false
+        },
+        {
+          "name": "emptyTrie",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike>>"
+    },
+    {
+      "name": "getDifficulty",
+      "module": "@ethereumjs/block",
+      "description": "Retrieves the header difficulty as a bigint if the field is provided.",
+      "params": [
+        {
+          "name": "headerData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint | null"
+    },
+    {
+      "name": "valuesArrayToHeaderData",
+      "module": "@ethereumjs/block",
+      "description": "Converts the canonical byte-array representation of a header into structured {@link HeaderData}.",
+      "params": [
+        {
+          "name": "values",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockHeaderBytes",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData"
+    },
+    {
+      "name": "Block",
+      "module": "@ethereumjs/block",
+      "description": "Class representing a block in the Ethereum network. The {@link BlockHeader} has its own\nclass and can be used independently, for a block it is included in the form of the\n{@link Block.header} property.\n\nA block object can be created with one of the following constructor methods\n(separate from the Block class to allow for tree shaking):\n\n- {@link createBlock }\n- {@link createBlockFromBytesArray }\n- {@link createBlockFromRLP }\n- {@link createBlockFromRPC }\n- {@link createBlockFromJSONRPCProvider }\n- {@link createBlockFromExecutionPayload }\n- {@link createBlockFromBeaconPayloadJSON }",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader | undefined",
+          "optional": true
+        },
+        {
+          "name": "transactions",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/tx/dist/esm/types\").TypedTransaction[] | undefined",
+          "optional": true
+        },
+        {
+          "name": "uncleHeaders",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader[] | undefined",
+          "optional": true
+        },
+        {
+          "name": "withdrawals",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/withdrawal\").Withdrawal[] | undefined",
+          "optional": true
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Block"
+    },
+    {
+      "name": "createBlock",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block from a block data dictionary",
+      "params": [
+        {
+          "name": "blockData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockData | undefined",
+          "optional": true
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createEmptyBlock",
+      "module": "@ethereumjs/block",
+      "description": "Simple static constructor if only an empty block is needed\n(tree shaking advantages since it does not draw all the tx constructors in)",
+      "params": [
+        {
+          "name": "headerData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createBlockFromBytesArray",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block from an array of Bytes values",
+      "params": [
+        {
+          "name": "values",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockBytes",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createBlockFromRLP",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block from a RLP-serialized block",
+      "params": [
+        {
+          "name": "serialized",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createBlockFromRPC",
+      "module": "@ethereumjs/block",
+      "description": "Creates a new block object from Ethereum JSON RPC.",
+      "params": [
+        {
+          "name": "blockParams",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").JSONRPCBlock",
+          "optional": false
+        },
+        {
+          "name": "uncles",
+          "type": "any[] | undefined",
+          "optional": true
+        },
+        {
+          "name": "options",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createBlockFromExecutionPayload",
+      "module": "@ethereumjs/block",
+      "description": "Method to retrieve a block from an execution payload",
+      "params": [
+        {
+          "name": "payload",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").ExecutionPayload",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block>"
+    },
+    {
+      "name": "createBlockFromBeaconPayloadJSON",
+      "module": "@ethereumjs/block",
+      "description": "Method to retrieve a block from a beacon payload JSON",
+      "params": [
+        {
+          "name": "payload",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/from-beacon-payload\").BeaconPayloadJSON",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block>"
+    },
+    {
+      "name": "createSealedCliqueBlock",
+      "module": "@ethereumjs/block",
+      "description": "Creates a block for Clique networks with the seal applied during instantiation.",
+      "params": [
+        {
+          "name": "blockData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockData | undefined",
+          "optional": false
+        },
+        {
+          "name": "cliqueSigner",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block"
+    },
+    {
+      "name": "createBlockFromJSONRPCProvider",
+      "module": "@ethereumjs/block",
+      "description": "",
+      "params": [
+        {
+          "name": "provider",
+          "type": "string | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/provider\").EthersProvider",
+          "optional": false
+        },
+        {
+          "name": "blockTag",
+          "type": "string | bigint",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block>"
+    },
+    {
+      "name": "cliqueEpochTransitionSigners",
+      "module": "@ethereumjs/block",
+      "description": "Returns a list of signers\n(only clique PoA, throws otherwise)\n\nThis function throws if not called on an epoch\ntransition block and should therefore be used\nin conjunction with {@link cliqueIsEpochTransition}",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address[]"
+    },
+    {
+      "name": "cliqueExtraSeal",
+      "module": "@ethereumjs/block",
+      "description": "Returns extra seal data\n(only clique PoA, throws otherwise)",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "cliqueExtraVanity",
+      "module": "@ethereumjs/block",
+      "description": "Returns extra vanity data\n(only clique PoA, throws otherwise)",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "cliqueIsEpochTransition",
+      "module": "@ethereumjs/block",
+      "description": "Checks if the block header is an epoch transition\nheader (only clique PoA, throws otherwise)",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "cliqueSigHash",
+      "module": "@ethereumjs/block",
+      "description": "PoA clique signature hash without the seal.",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "cliqueSigner",
+      "module": "@ethereumjs/block",
+      "description": "Returns the signer address",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address"
+    },
+    {
+      "name": "cliqueVerifySignature",
+      "module": "@ethereumjs/block",
+      "description": "Verifies the signature of the block (last 65 bytes of extraData field)\n(only clique PoA, throws otherwise)\n\n Method throws if signature is invalid",
+      "params": [
+        {
+          "name": "header",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        },
+        {
+          "name": "signerList",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/address\").Address[]",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "ethashCanonicalDifficulty",
+      "module": "@ethereumjs/block",
+      "description": "Returns the canonical difficulty for this block.",
+      "params": [
+        {
+          "name": "block",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block",
+          "optional": false
+        },
+        {
+          "name": "parentBlock",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block",
+          "optional": false
+        }
+      ],
+      "returnType": "bigint"
+    },
+    {
+      "name": "createBlockHeader",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block header from a header data dictionary",
+      "params": [
+        {
+          "name": "headerData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData | undefined",
+          "optional": true
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader"
+    },
+    {
+      "name": "createBlockHeaderFromBytesArray",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block header from an array of bytes values",
+      "params": [
+        {
+          "name": "values",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockHeaderBytes",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader"
+    },
+    {
+      "name": "createBlockHeaderFromRLP",
+      "module": "@ethereumjs/block",
+      "description": "Static constructor to create a block header from a RLP-serialized header",
+      "params": [
+        {
+          "name": "serializedHeaderData",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader"
+    },
+    {
+      "name": "createSealedCliqueBlockHeader",
+      "module": "@ethereumjs/block",
+      "description": "Creates a Clique block header with the seal applied during instantiation.",
+      "params": [
+        {
+          "name": "headerData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData | undefined",
+          "optional": false
+        },
+        {
+          "name": "cliqueSigner",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader"
+    },
+    {
+      "name": "createBlockHeaderFromRPC",
+      "module": "@ethereumjs/block",
+      "description": "Creates a new block header object from Ethereum JSON RPC.",
+      "params": [
+        {
+          "name": "blockParams",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").JSONRPCBlock",
+          "optional": false
+        },
+        {
+          "name": "options",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader"
+    },
+    {
+      "name": "BlockHeader",
+      "module": "@ethereumjs/block",
+      "description": "An object that represents the block header.",
+      "params": [
+        {
+          "name": "headerData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").HeaderData",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "BlockHeader"
+    }
+  ],
+  "@ethereumjs/blockchain": [
+    {
+      "name": "Blockchain",
+      "module": "@ethereumjs/blockchain",
+      "description": "Blockchain implementation to create and maintain a valid canonical chain\nof block headers or blocks with support for reorgs and the ability to provide\ncustom DB backends.\n\nBy default consensus validation is not provided since with the switch to\nProof-of-Stake consensus is validated by the Ethereum consensus layer.\nIf consensus validation is desired for Ethash or Clique blockchains the\noptional `consensusDict` option can be used to pass in validation objects.\n\nA Blockchain object can be created with the constructor method:\n\n- {@link createBlockchain}",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/types\").BlockchainOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Blockchain"
+    },
+    {
+      "name": "CasperConsensus",
+      "module": "@ethereumjs/blockchain",
+      "description": "This class encapsulates Casper-related consensus functionality when used with the Blockchain class.",
+      "params": [],
+      "returnType": "CasperConsensus"
+    },
+    {
+      "name": "CliqueConsensus",
+      "module": "@ethereumjs/blockchain",
+      "description": "This class encapsulates Clique-related consensus functionality when used with the Blockchain class.\nNote: reorgs which happen between epoch transitions, which change the internal voting state over the reorg\nwill result in failure and is currently not supported.\nThe hotfix for this could be: re-load the latest epoch block (this has the clique state in the extraData of the header)\nNow replay all blocks on top of it. This should validate the chain up to the new/reorged tip which previously threw.",
+      "params": [],
+      "returnType": "CliqueConsensus"
+    },
+    {
+      "name": "EthashConsensus",
+      "module": "@ethereumjs/blockchain",
+      "description": "This class encapsulates Ethash-related consensus functionality when used with the Blockchain class.",
+      "params": [
+        {
+          "name": "ethash",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/consensus/ethash\").MinimalEthashInterface",
+          "optional": false
+        }
+      ],
+      "returnType": "EthashConsensus"
+    },
+    {
+      "name": "DBOp",
+      "module": "@ethereumjs/blockchain",
+      "description": "The DBOp class aids creating database operations which is used by `level` using a more high-level interface",
+      "params": [],
+      "returnType": "DBOp"
+    },
+    {
+      "name": "DBSaveLookups",
+      "module": "@ethereumjs/blockchain",
+      "description": "",
+      "params": [
+        {
+          "name": "blockHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "blockNumber",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "skipNumIndex",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/db/operation\").DBOp[]"
+    },
+    {
+      "name": "DBSetBlockOrHeader",
+      "module": "@ethereumjs/blockchain",
+      "description": "",
+      "params": [
+        {
+          "name": "blockBody",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/block/block\").Block | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/header/header\").BlockHeader",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/db/operation\").DBOp[]"
+    },
+    {
+      "name": "DBSetHashToNumber",
+      "module": "@ethereumjs/blockchain",
+      "description": "",
+      "params": [
+        {
+          "name": "blockHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "blockNumber",
+          "type": "bigint",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/db/operation\").DBOp"
+    },
+    {
+      "name": "DBSetTD",
+      "module": "@ethereumjs/blockchain",
+      "description": "",
+      "params": [
+        {
+          "name": "TD",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "blockNumber",
+          "type": "bigint",
+          "optional": false
+        },
+        {
+          "name": "blockHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/db/operation\").DBOp"
+    },
+    {
+      "name": "createBlockchain",
+      "module": "@ethereumjs/blockchain",
+      "description": "",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/types\").BlockchainOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/blockchain\").Blockchain>"
+    },
+    {
+      "name": "createBlockchainFromBlocksData",
+      "module": "@ethereumjs/blockchain",
+      "description": "Creates a blockchain from a list of block objects,\nobjects must be readable by {@link createBlock}",
+      "params": [
+        {
+          "name": "blocksData",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/block/dist/esm/types\").BlockData[]",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/types\").BlockchainOptions | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/blockchain/dist/esm/blockchain\").Blockchain>"
+    },
+    {
+      "name": "genGenesisStateRoot",
+      "module": "@ethereumjs/blockchain",
+      "description": "Safe creation of a new Blockchain object awaiting the initialization function,\nencouraged method to use when creating a blockchain object.\n\n\nMerkle genesis root",
+      "params": [
+        {
+          "name": "genesisState",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GenesisState",
+          "optional": false
+        },
+        {
+          "name": "common",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike>>"
+    },
+    {
+      "name": "getGenesisStateRoot",
+      "module": "@ethereumjs/blockchain",
+      "description": "Returns the genesis state root if chain is well known or an empty state's root otherwise",
+      "params": [
+        {
+          "name": "chainId",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/enums\").Chain",
+          "optional": false
+        },
+        {
+          "name": "common",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike>>"
+    }
+  ],
+  "@ethereumjs/evm": [
+    {
+      "name": "EOFContainer",
+      "module": "@ethereumjs/evm",
+      "description": "Main constructor for the EOFContainer",
+      "params": [
+        {
+          "name": "buf",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "eofMode",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/eof/container\").EOFContainerMode | undefined",
+          "optional": true
+        },
+        {
+          "name": "dataSectionAllowedSmaller",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "EOFContainer"
+    },
+    {
+      "name": "EVM",
+      "module": "@ethereumjs/evm",
+      "description": "The EVM (Ethereum Virtual Machine) is responsible for executing EVM bytecode, processing transactions, and managing state changes. It handles both contract calls and contract creation operations.\n\nAn EVM instance can be created with the constructor method:\n\n- {@link createEVM}",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/types\").EVMOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "EVM"
+    },
+    {
+      "name": "EVMError",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "error",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/errors\").EVMErrorType",
+          "optional": false
+        }
+      ],
+      "returnType": "EVMError"
+    },
+    {
+      "name": "EVMMockBlockchain",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [],
+      "returnType": "EVMMockBlockchain"
+    },
+    {
+      "name": "getActivePrecompiles",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "common",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common",
+          "optional": false
+        },
+        {
+          "name": "customPrecompiles",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/precompiles/index\").CustomPrecompile[] | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Map<string, import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/precompiles/types\").PrecompileFunc>"
+    },
+    {
+      "name": "getOpcodesForHF",
+      "module": "@ethereumjs/evm",
+      "description": "Get suitable opcodes for the required hardfork.",
+      "params": [
+        {
+          "name": "common",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common",
+          "optional": false
+        },
+        {
+          "name": "customOpcodes",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/types\").CustomOpcode[] | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "OpcodeContext"
+    },
+    {
+      "name": "MCLBLS",
+      "module": "@ethereumjs/evm",
+      "description": "Implementation of the `EVMBLSInterface` using the `mcl-wasm` WASM `mcl` wrapper library,\nsee https://github.com/herumi/mcl-wasm.\n\nThis can be optionally used to replace the build-in Noble implementation (`NobleBLS`) with\na more performant WASM variant. See EVM `bls` constructor option on how to use.",
+      "params": [
+        {
+          "name": "mcl",
+          "type": "any",
+          "optional": false
+        }
+      ],
+      "returnType": "MCLBLS"
+    },
+    {
+      "name": "Message",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "opts",
+          "type": "MessageOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "Message"
+    },
+    {
+      "name": "NobleBLS",
+      "module": "@ethereumjs/evm",
+      "description": "Implementation of the `EVMBLSInterface` using the `ethereum-cryptography (`@noble/curves`)\nJS library, see https://github.com/ethereum/js-ethereum-cryptography.\n\nThis is the EVM default implementation.",
+      "params": [],
+      "returnType": "NobleBLS"
+    },
+    {
+      "name": "NobleBN254",
+      "module": "@ethereumjs/evm",
+      "description": "Implementation of the `EVMBN254Interface` using the `ethereum-cryptography (`@noble/curves`)\nJS library, see https://github.com/ethereum/js-ethereum-cryptography.\n\nThis is the EVM default implementation.",
+      "params": [],
+      "returnType": "NobleBN254"
+    },
+    {
+      "name": "RustBN254",
+      "module": "@ethereumjs/evm",
+      "description": "Implementation of the `EVMBN254Interface` using a WASM wrapper https://github.com/ethereumjs/rustbn.js\naround the Parity fork of the Zcash bn pairing cryptography library.\n\nThis can be optionally used to replace the build-in Noble implementation (`NobleBN254`) with\na more performant WASM variant. See EVM `bls` constructor option on how to use.",
+      "params": [
+        {
+          "name": "rustbn",
+          "type": "any",
+          "optional": false
+        }
+      ],
+      "returnType": "RustBN254"
+    },
+    {
+      "name": "validateEOF",
+      "module": "@ethereumjs/evm",
+      "description": "This method validates the EOF. It also performs deeper validation of the body, such as stack/opcode validation\nThis is ONLY necessary when trying to deploy contracts from a transaction: these can submit containers which are invalid\nSince all deployed EOF containers are valid by definition, `validateEOF` does not need to be called each time an EOF contract is called",
+      "params": [
+        {
+          "name": "input",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "evm",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/evm\").EVM",
+          "optional": false
+        },
+        {
+          "name": "containerMode",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/eof/verify\").ContainerSectionType | undefined",
+          "optional": true
+        },
+        {
+          "name": "eofMode",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/eof/container\").EOFContainerMode | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/eof/container\").EOFContainer"
+    },
+    {
+      "name": "Timer",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "tag",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "Timer"
+    },
+    {
+      "name": "EVMPerformanceLogger",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [],
+      "returnType": "EVMPerformanceLogger"
+    },
+    {
+      "name": "decodeBinaryAccessState",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "treeIndex",
+          "type": "number | bigint",
+          "optional": false
+        },
+        {
+          "name": "chunkIndex",
+          "type": "number",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/interfaces\").BinaryTreeAccessedState"
+    },
+    {
+      "name": "BinaryTreeAccessWitness",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "opts",
+          "type": "{ hashFunction: (msg: Uint8Array<ArrayBufferLike>) => Uint8Array<ArrayBufferLike>; stems?: Map<`0x${string}`, import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/binaryTreeAccessWitness\").BinaryStemAccessEvent & import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/binaryTreeAccessWitness\").BinaryStemMeta> | undefined; chunks?: Map<`0x${string}`, import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/binaryTreeAccessWitness\").BinaryChunkAccessEvent> | undefined; }",
+          "optional": false
+        }
+      ],
+      "returnType": "BinaryTreeAccessWitness"
+    },
+    {
+      "name": "generateBinaryExecutionWitness",
+      "module": "@ethereumjs/evm",
+      "description": "",
+      "params": [
+        {
+          "name": "stateManager",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/statemanager/dist/esm/statefulBinaryTreeStateManager\").StatefulBinaryTreeStateManager",
+          "optional": false
+        },
+        {
+          "name": "accessWitness",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/binaryTreeAccessWitness\").BinaryTreeAccessWitness",
+          "optional": false
+        },
+        {
+          "name": "parentStateRoot",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/binaryTree\").BinaryTreeExecutionWitness>"
+    },
+    {
+      "name": "createEVM",
+      "module": "@ethereumjs/evm",
+      "description": "Use this async static constructor for the initialization\nof an EVM object",
+      "params": [
+        {
+          "name": "createOpts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/types\").EVMOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/evm/dist/esm/evm\").EVM>"
+    }
+  ],
+  "@ethereumjs/vm": [
+    {
+      "name": "Bloom",
+      "module": "@ethereumjs/vm",
+      "description": "",
+      "params": [
+        {
+          "name": "bitvector",
+          "type": "Uint8Array<ArrayBufferLike> | undefined",
+          "optional": true
+        },
+        {
+          "name": "common",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/common\").Common | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Bloom"
+    },
+    {
+      "name": "BlockBuilder",
+      "module": "@ethereumjs/vm",
+      "description": "",
+      "params": [
+        {
+          "name": "vm",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/vm\").VM",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").BuildBlockOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "BlockBuilder"
+    },
+    {
+      "name": "buildBlock",
+      "module": "@ethereumjs/vm",
+      "description": "Build a block on top of the current state\nby adding one transaction at a time.\n\nCreates a checkpoint on the StateManager and modifies the state\nas transactions are run. The checkpoint is committed on {@link BlockBuilder.build}\nor discarded with {@link BlockBuilder.revert}.",
+      "params": [
+        {
+          "name": "vm",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/vm\").VM",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").BuildBlockOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/buildBlock\").BlockBuilder>"
+    },
+    {
+      "name": "encodeReceipt",
+      "module": "@ethereumjs/vm",
+      "description": "Returns the encoded tx receipt.",
+      "params": [
+        {
+          "name": "receipt",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").TxReceipt",
+          "optional": false
+        },
+        {
+          "name": "txType",
+          "type": "0 | 1 | 2 | 3 | 4",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "runBlock",
+      "module": "@ethereumjs/vm",
+      "description": "Processes the `block` running all of the transactions it contains and updating the miner's account\n\nvm method modifies the state if successfully executed and header fields are valid.\nstate modifications will be reverted if an exception is raised during execution or validation.",
+      "params": [
+        {
+          "name": "vm",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/vm\").VM",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").RunBlockOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").RunBlockResult>"
+    },
+    {
+      "name": "runTx",
+      "module": "@ethereumjs/vm",
+      "description": "",
+      "params": [
+        {
+          "name": "vm",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/vm\").VM",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").RunTxOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").RunTxResult>"
+    },
+    {
+      "name": "VM",
+      "module": "@ethereumjs/vm",
+      "description": "The VM is a state transition machine that executes EVM bytecode and updates the state.\nIt can be used to execute transactions, blocks, individual transactions, or snippets of EVM bytecode.\n\nA VM can be created with the constructor method:\n\n- {@link createVM}",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").VMOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "VM"
+    },
+    {
+      "name": "createVM",
+      "module": "@ethereumjs/vm",
+      "description": "VM async constructor. Creates engine instance and initializes it.",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/types\").VMOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/vm/dist/esm/vm\").VM>"
+    }
+  ],
+  "@ethereumjs/mpt": [
+    {
+      "name": "createMPT",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").MPTOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie>"
+    },
+    {
+      "name": "createMPTFromProof",
+      "module": "@ethereumjs/mpt",
+      "description": "Create a trie from a given (EIP-1186)[https://eips.ethereum.org/EIPS/eip-1186] proof. A proof contains the encoded trie nodes\nfrom the root node to the leaf node storing state data.",
+      "params": [
+        {
+          "name": "proof",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Proof",
+          "optional": false
+        },
+        {
+          "name": "trieOpts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").MPTOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie>"
+    },
+    {
+      "name": "CheckpointDB",
+      "module": "@ethereumjs/mpt",
+      "description": "DB is a thin wrapper around the underlying levelup db,\nwhich validates inputs and sets encoding type.",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").CheckpointDBOpts",
+          "optional": false
+        }
+      ],
+      "returnType": "CheckpointDB"
+    },
+    {
+      "name": "MerklePatriciaTrie",
+      "module": "@ethereumjs/mpt",
+      "description": "The basic trie interface, use with `import { MerklePatriciaTrie } from '@ethereumjs/mpt'`.\n\nA MerklePatriciaTrie object can be created with the constructor method:\n\n- {@link createMPT}\n\nA sparse MerklePatriciaTrie object can be created from a merkle proof:\n\n- {@link createMPTFromProof}",
+      "params": [
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").MPTOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "MerklePatriciaTrie"
+    },
+    {
+      "name": "BranchMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [],
+      "returnType": "BranchMPTNode"
+    },
+    {
+      "name": "ExtensionMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "nibbles",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Nibbles",
+          "optional": false
+        },
+        {
+          "name": "value",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "ExtensionMPTNode"
+    },
+    {
+      "name": "LeafMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "nibbles",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Nibbles",
+          "optional": false
+        },
+        {
+          "name": "value",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "LeafMPTNode"
+    },
+    {
+      "name": "decodeRawMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "raw",
+          "type": "Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/branch\").BranchMPTNode | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/extension\").ExtensionMPTNode | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/leaf\").LeafMPTNode"
+    },
+    {
+      "name": "isRawMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "n",
+          "type": "Uint8Array<ArrayBufferLike> | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/util/dist/esm/types\").NestedUint8Array",
+          "optional": false
+        }
+      ],
+      "returnType": "boolean"
+    },
+    {
+      "name": "decodeMPTNode",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "node",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/branch\").BranchMPTNode | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/extension\").ExtensionMPTNode | import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/node/leaf\").LeafMPTNode"
+    },
+    {
+      "name": "verifyMerkleProof",
+      "module": "@ethereumjs/mpt",
+      "description": "An (EIP-1186)[https://eips.ethereum.org/EIPS/eip-1186] proof contains the encoded trie nodes\nfrom the root node to the leaf node storing state data.",
+      "params": [
+        {
+          "name": "key",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "proof",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Proof",
+          "optional": false
+        },
+        {
+          "name": "opts",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").MPTOpts | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike> | null>"
+    },
+    {
+      "name": "createMerkleProof",
+      "module": "@ethereumjs/mpt",
+      "description": "Creates a proof from a trie and key that can be verified using {@link verifyMPTWithMerkleProof}. An (EIP-1186)[https://eips.ethereum.org/EIPS/eip-1186] proof contains\nthe encoded trie nodes from the root node to the leaf node storing state data. The returned proof will be in the format of an array that contains Uint8Arrays of\nserialized branch, extension, and/or leaf nodes.",
+      "params": [
+        {
+          "name": "trie",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie",
+          "optional": false
+        },
+        {
+          "name": "key",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Proof>"
+    },
+    {
+      "name": "updateMPTFromMerkleProof",
+      "module": "@ethereumjs/mpt",
+      "description": "Updates a trie from a proof by putting all the nodes in the proof into the trie. Pass {@param shouldVerifyRoot} as true to check\nthat root key of proof matches root of trie and throw if not.\nAn (EIP-1186)[https://eips.ethereum.org/EIPS/eip-1186] proof contains the encoded trie nodes from the root node to the leaf node storing state data.",
+      "params": [
+        {
+          "name": "trie",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie",
+          "optional": false
+        },
+        {
+          "name": "proof",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Proof",
+          "optional": false
+        },
+        {
+          "name": "shouldVerifyRoot",
+          "type": "boolean | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike> | undefined>"
+    },
+    {
+      "name": "verifyMPTWithMerkleProof",
+      "module": "@ethereumjs/mpt",
+      "description": "Verifies a proof by putting all of its nodes into a trie and attempting to get the proven key. An (EIP-1186)[https://eips.ethereum.org/EIPS/eip-1186] proof\ncontains the encoded trie nodes from the root node to the leaf node storing state data.",
+      "params": [
+        {
+          "name": "trie",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/mpt\").MerklePatriciaTrie",
+          "optional": false
+        },
+        {
+          "name": "rootHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "key",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "proof",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Proof",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike> | null>"
+    },
+    {
+      "name": "verifyMerkleRangeProof",
+      "module": "@ethereumjs/mpt",
+      "description": "Checks whether the given leaf nodes and edge proof can prove the given trie leaves range is matched with the specific root.\n\nA range proof is a proof that includes the encoded trie nodes from the root node to leaf node for one or more branches of a trie,\nallowing an entire range of leaf nodes to be validated. This is useful in applications such as snap sync where contiguous ranges\nof state trie data is received and validated for constructing world state, locally.\n\nThere are four situations:\n\n- All elements proof. In this case the proof can be null, but the range should\n  be all the leaves in the trie.\n\n- One element proof. In this case no matter the edge proof is a non-existent\n  proof or not, we can always verify the correctness of the proof.\n\n- Zero element proof. In this case a single non-existent proof is enough to prove.\n  Besides, if there are still some other leaves available on the right side, then\n  an error will be returned.\n\n- Two edge elements proof. In this case two existent or non-existent proof(first and last) should be provided.\n\nNOTE: Currently only supports verification when the length of firstKey and lastKey are the same.",
+      "params": [
+        {
+          "name": "rootHash",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        },
+        {
+          "name": "firstKeyRaw",
+          "type": "Uint8Array<ArrayBufferLike> | null",
+          "optional": false
+        },
+        {
+          "name": "lastKeyRaw",
+          "type": "Uint8Array<ArrayBufferLike> | null",
+          "optional": false
+        },
+        {
+          "name": "keysRaw",
+          "type": "Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        },
+        {
+          "name": "values",
+          "type": "Uint8Array<ArrayBufferLike>[]",
+          "optional": false
+        },
+        {
+          "name": "proof",
+          "type": "Uint8Array<ArrayBufferLike>[] | null",
+          "optional": false
+        },
+        {
+          "name": "useKeyHashingFunction",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").HashKeysFunction | undefined",
+          "optional": true
+        }
+      ],
+      "returnType": "Promise<boolean>"
+    },
+    {
+      "name": "nibblesToBytes",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "nibbles",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "hexToKeybytes",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "hex",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "nibblesToCompactBytes",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "nibbles",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "bytesToNibbles",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "str",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>"
+    },
+    {
+      "name": "compactBytesToNibbles",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "compact",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "nibbleTypeToByteType",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "arr",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Nibbles",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "byteTypeToNibbleType",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "key",
+          "type": "Uint8Array<ArrayBufferLike>",
+          "optional": false
+        }
+      ],
+      "returnType": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Nibbles"
+    },
+    {
+      "name": "pathToHexKey",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "path",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "extension",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/mpt/dist/esm/types\").Nibbles",
+          "optional": false
+        },
+        {
+          "name": "retType",
+          "type": "string",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBufferLike>"
+    },
+    {
+      "name": "mergeAndFormatKeyPaths",
+      "module": "@ethereumjs/mpt",
+      "description": "",
+      "params": [
+        {
+          "name": "pathStrings",
+          "type": "string[]",
+          "optional": false
+        }
+      ],
+      "returnType": "Uint8Array<ArrayBuffer>[][]"
+    },
+    {
+      "name": "genesisMPTStateRoot",
+      "module": "@ethereumjs/mpt",
+      "description": "Derives the stateRoot of the genesis block based on genesis allocations",
+      "params": [
+        {
+          "name": "genesisState",
+          "type": "import(\"/home/scottypoi/Documents/github/ethereumjs-playground/node_modules/@ethereumjs/common/dist/esm/gethGenesis\").GenesisState",
+          "optional": false
+        }
+      ],
+      "returnType": "Promise<Uint8Array<ArrayBufferLike>>"
+    },
+    {
+      "name": "WalkController",
+      "module": "@ethereumjs/mpt",
+      "description": "WalkController is an interface to control how the trie is being traversed.",
+      "params": [],
+      "returnType": "WalkController"
+    }
+  ]
+}

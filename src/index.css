@@ -51,7 +51,7 @@
 }
 
 #root {
-  width: 1126px;
+  /* width: 1126px; */
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
@@ -108,4 +108,403 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+/* ─── FunctionBrowser root ───────────────────────────────────────── */
+
+.fnb-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;        /* critical — lets flexbox shrink below content size */
+  flex: 1;              /* fills the left-panel, not the whole viewport */
+  overflow: hidden;
+}
+
+.fnb-meta {
+  font-size: 10px;
+  color: var(--color-text-3);
+  padding: 5px 10px 3px;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+.fnb-list {
+  flex: 1;
+  min-height: 0;        /* same fix — without this, overflow: auto does nothing */
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-2) transparent;
+}
+
+.left-panel {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;        /* add this */
+  background: var(--color-bg-2);
+  border-right: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+/* ─── Search ─────────────────────────────────────────────────────── */
+
+.fnb-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.fnb-search-icon {
+  font-size: 14px;
+  color: var(--color-text-3);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.fnb-search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--color-text);
+  font-size: 12.5px;
+  font-family: var(--font-mono);
+  min-width: 0;
+}
+
+.fnb-search-input::placeholder { color: var(--color-text-3); }
+
+.fnb-search-clear {
+  background: none;
+  border: none;
+  font-size: 10px;
+  color: var(--color-text-3);
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 3px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.fnb-search-clear:hover { color: var(--color-text-2); background: var(--color-bg-3); }
+
+/* ─── Meta line ──────────────────────────────────────────────────── */
+
+.fnb-meta {
+  font-size: 10px;
+  color: var(--color-text-3);
+  padding: 5px 10px 3px;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+/* ─── List ───────────────────────────────────────────────────────── */
+
+.fnb-list {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-2) transparent;
+}
+
+.fnb-group { padding-bottom: 4px; }
+
+.fnb-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 10px 10px 3px;
+  gap: 6px;
+}
+
+.fnb-group-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--color-text-3);
+  flex-shrink: 0;
+}
+
+.fnb-group-module {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  color: var(--color-text-3);
+  opacity: 0.55;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+/* ─── Accordion item ─────────────────────────────────────────────── */
+
+.fna-group { padding-bottom: 4px; }
+
+.fna-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 10px 10px 3px;
+  gap: 6px;
+}
+
+.fna-group-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--color-text-3);
+  flex-shrink: 0;
+}
+
+.fna-group-module {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  color: var(--color-text-3);
+  opacity: 0.55;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.fna-item {
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s;
+}
+
+.fna-item--open {
+  border-bottom-color: var(--color-border);
+}
+
+/* ── Header row ── */
+
+.fna-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.1s;
+  user-select: none;
+}
+
+.fna-header:hover        { background: var(--color-bg-3); }
+.fna-item--open .fna-header { background: rgba(74, 222, 128, 0.05); }
+.fna-header:focus-visible { outline: 1px solid var(--color-accent); outline-offset: -1px; }
+
+.fna-chevron {
+  font-size: 10px;
+  color: var(--color-text-3);
+  flex-shrink: 0;
+  width: 10px;
+  transition: color 0.1s;
+}
+
+.fna-item--open .fna-chevron { color: var(--color-accent); }
+
+.fna-name {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--color-text-2);
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+  transition: color 0.1s;
+}
+
+.fna-item--open .fna-name { color: var(--color-accent); }
+
+.fna-use-btn {
+  font-size: 10.5px;
+  font-weight: 500;
+  background: transparent;
+  border: 1px solid var(--color-border-2);
+  border-radius: 4px;
+  color: var(--color-text-3);
+  padding: 2px 7px;
+  cursor: pointer;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: all 0.1s;
+  line-height: 1.4;
+}
+
+.fna-header:hover .fna-use-btn  { opacity: 1; }
+.fna-use-btn:hover {
+  background: var(--color-accent);
+  border-color: transparent;
+  color: #0a1a0f;
+}
+
+/* ── Collapsible body ── */
+
+.fna-body {
+  overflow: hidden;
+  transition: max-height 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fna-body-inner {
+  padding: 10px 12px 14px 26px; /* left-indent aligns with name */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fna-desc {
+  font-size: 12px;
+  color: var(--color-text-2);
+  line-height: 1.6;
+}
+
+.fna-section { display: flex; flex-direction: column; gap: 5px; }
+
+.fna-section-label {
+  font-size: 9.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-3);
+}
+
+.fna-param {
+  background: var(--color-bg-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 7px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.fna-param-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fna-param-name {
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.fna-param-badge {
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-warn);
+  background: rgba(251,191,36,0.1);
+  border: 1px solid rgba(251,191,36,0.2);
+  border-radius: 3px;
+  padding: 1px 5px;
+}
+
+.fna-param-kind {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--color-info);
+  margin-left: auto;
+}
+
+.fna-param-example {
+  font-size: 10.5px;
+  font-family: var(--font-mono);
+  color: var(--color-text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fna-param-desc {
+  font-size: 11px;
+  color: var(--color-text-3);
+  line-height: 1.5;
+}
+
+.fna-returns {
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  color: var(--color-result);
+}
+
+.fna-preview {
+  font-size: 10.5px;
+  font-family: var(--font-mono);
+  color: var(--color-text-2);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.fna-insert-btn {
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--color-accent);
+  color: #0a1a0f;
+  border: none;
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.fna-insert-btn:hover { background: #6ee7a0; }
+
+/* ─── Detail footer ──────────────────────────────────────────────── */
+
+.detail-footer {
+  padding: 12px 14px;
+  border-top: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.detail-insert-btn {
+  width: 100%;
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--color-accent);
+  color: #0a1a0f;
+  border: none;
+  border-radius: var(--radius);
+  padding: 8px 0;
+  cursor: pointer;
+  transition: background 0.1s;
+  letter-spacing: -0.01em;
+}
+
+.detail-insert-btn:hover { background: #6ee7a0; }
+
+@media (max-width: 700px) {
+  .left-panel {
+    width: 100%;
+    height: 240px;
+    flex-shrink: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .app {
+    flex-direction: column;
+  }
+
+  .detail-panel {
+    left: 0;
+    width: 100vw;
+  }
 }
